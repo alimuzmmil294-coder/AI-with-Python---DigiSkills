@@ -1,3 +1,6 @@
+# Local virtual environments used by the notebooks and scripts.
 .venv
 .venv-1
+
+# Dependency files are intentionally ignored in this learning workspace.
 requirements.txt
