@@ -24,6 +24,22 @@ AI with Python/
 The scripts are intentionally small. The notebooks contain the teaching
 examples and are the main place to experiment.
 
+## How Python code runs
+
+This is the mental model to use while reading every example:
+
+```mermaid
+flowchart LR
+    A[Write Python statements] --> B[Python interpreter]
+    B --> C{Next statement?}
+    C -->|yes| B
+    C -->|no| D[Program finishes]
+```
+
+Python normally executes statements from top to bottom. A loop, function, or
+conditional changes that straight-line flow deliberately; the notebooks show
+each of those changes with small examples.
+
 ## Quick start
 
 The only requirement for the scripts is Python. From the project root, run:
@@ -53,6 +69,53 @@ Then open `ExampleCode/Pythonintro.ipynb`, `FirstCode/code.ipynb`, or
 | `ExampleCode/Pythonintro.ipynb` | Notebook basics |
 | `FirstCode/code.ipynb` | Loops, collections, input, conversion, and functions |
 | `OOPInPython/code.ipynb` | Classes, attributes, and constructors |
+
+## Core ideas at a glance
+
+Use the data structure that matches the question you are asking:
+
+```mermaid
+flowchart TD
+    Q[What kind of data do I have?] --> S[Unique values only?]
+    S -->|yes| SET[set: {1, 2, 3}]
+    S -->|no| K[Need names or keys?]
+    K -->|yes| DICT[dict: {"name": "Ali"}]
+    K -->|no| O[Need an ordered sequence?]
+    O -->|changeable| LIST[list: ["a", "b"]]
+    O -->|fixed| TUPLE[tuple: ("a", "b")]
+```
+
+For example, a list is useful for a changing collection, while a dictionary is
+better when each value has a meaningful label:
+
+```python
+scores = [85, 92, 78]                 # ordered, changeable values
+student = {"name": "Muzammil", "score": 92}  # labeled values
+
+average = sum(scores) / len(scores)
+print(f"{student['name']} has an average of {average:.1f}.")
+```
+
+Expected output:
+
+```text
+Muzammil has an average of 85.0.
+```
+
+## From functions to objects
+
+Functions group behavior. Classes group related data and behavior so that you
+can create multiple independent objects from one design:
+
+```mermaid
+flowchart LR
+    S[Student class\nname, marks, average()] -->|creates| A[student_a\nAlice's data]
+    S -->|creates| B[student_b\nBilal's data]
+```
+
+The `OOPInPython` notebook builds this idea step by step: define a class,
+construct an object, read its attributes, then add a method that operates on
+the object’s own data.
 
 ## Notes for contributors
 
