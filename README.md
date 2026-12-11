@@ -122,6 +122,9 @@ the object’s own data.
 - Keep beginner examples small and runnable on their own.
 - Keep comments accurate and concise; explain why a line exists when the code
   alone is not clear.
+- Use comments to explain a learning point or decision, not to narrate every
+  obvious statement.
+- Keep commented-out experiments short and label how a learner can run them.
 - Put longer explanations in this README or notebook Markdown cells.
 - Do not commit `.venv` or `.venv-1`; they are local environments.
 - If external packages are introduced, document them in a dependency file and

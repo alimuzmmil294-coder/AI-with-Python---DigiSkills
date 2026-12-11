@@ -1,3 +1,5 @@
+# A small polymorphism example: each class provides the same method name,
+# but each object supplies its own implementation.
 print("Hello, World!")
 
 
@@ -16,12 +18,13 @@ class Dog:
         print("Dog's sound is : Woof, woof!")
 
 
+# The loop calls `sound()` on different object types through one interface.
 for pet in [Dog(), Cat()]:
     pet.sound()
 
 
+# Uncomment these lines to compare individual objects and their behavior:
 # cat = Cat()
 # animal = Animal()
 # animal.sound()
 # cat.sound()
-# # cat.meow()
