@@ -1,0 +1,26 @@
+
+Captain_ID,Player_Name,Country,Gender,Date_of_Birth,Playing_Role,Batting_Style,Bowling_Style,Format,Captaincy_Start_Year,Captaincy_End_Year,Captaincy_Matches,Captaincy_Wins,Captaincy_Losses,Captaincy_Draws,Captaincy_Ties,Career_Matches,Career_Runs,Career_Batting_Average,Career_Centuries,Career_Half_Centuries,Career_Highest_Score,Career_Wickets,Career_Bowling_Average,Career_Catches,Career_Stumpings,Dropped_Catches,Major_Achievements
+C001,Don Bradman,Australia,Male,1908-08-27,Batter,Right-hand bat,,Test,1936,1948,,,,,52,6996,99.94,29,13,334,2,36.00,,,,,
+C002,Clive Lloyd,West Indies,Male,1944-08-31,Batter,Left-hand bat,Right-arm medium,Test,1974,1985,,,,,110,7515,46.67,19,39,242,10,53.00,,,,,World Cup winner 1975 and 1979
+C003,Allan Border,Australia,Male,1955-07-27,Batter,Left-hand bat,Right-arm off-break,Test,1984,1994,,,,,156,11174,50.56,27,63,205,39,39.10,,,,,
+C004,Imran Khan,Pakistan,Male,1952-10-05,All-rounder,Right-hand bat,Right-arm fast,Test,1982,1992,,,,,88,3807,37.69,6,18,136,362,22.81,,,,,World Cup winner 1992
+C005,Arjuna Ranatunga,Sri Lanka,Male,1963-12-01,Batter,Left-hand bat,Right-arm medium,Test,1989,1999,,,,,93,5105,35.70,4,38,135,16,59.00,,,,,World Cup winner 1996
+C006,Steve Waugh,Australia,Male,1965-06-02,All-rounder,Right-hand bat,Right-arm medium,Test,1999,2004,,,,,168,10927,51.06,32,50,200,92,37.44,,,,,
+C007,Ricky Ponting,Australia,Male,1974-12-19,Batter,Right-hand bat,Right-arm medium,Test,2004,2010,,,,,168,13378,51.85,41,62,257,5,56.00,,,,,World Cup winner 2003 and 2007
+C008,MS Dhoni,India,Male,1981-07-07,Wicketkeeper Batter,Right-hand bat,Right-arm medium,Test,2008,2014,,,,,90,4876,38.09,6,33,224,0,,256,38,,World Cup winner 2011
+C009,Virat Kohli,India,Male,1988-11-05,Batter,Right-hand bat,Right-arm medium,Test,2014,2022,,,,,123,9230,46.85,30,31,254,0,,,,,
+C010,Graeme Smith,South Africa,Male,1981-02-01,Batter,Left-hand bat,Right-arm medium,Test,2003,2014,,,,,117,9265,48.25,27,38,277,8,70.00,,,,,
+C011,MS Dhoni,India,Male,1981-07-07,Wicketkeeper Batter,Right-hand bat,Right-arm medium,ODI,2007,2018,,,,,350,10773,50.57,10,73,183,1,31.00,321,123,,World Cup winner 2011
+C012,Ricky Ponting,Australia,Male,1974-12-19,Batter,Right-hand bat,Right-arm medium,ODI,2002,2012,,,,,375,13704,42.03,30,82,164,3,34.00,,,,,World Cup winner 2003 and 2007
+C013,Virat Kohli,India,Male,1988-11-05,Batter,Right-hand bat,Right-arm medium,ODI,2017,2021,,,,,302,14181,57.88,51,74,183,5,49.00,,,,,
+C014,Imran Khan,Pakistan,Male,1952-10-05,All-rounder,Right-hand bat,Right-arm fast,ODI,1982,1992,,,,,175,3709,33.41,1,19,102,182,26.61,,,,,World Cup winner 1992
+C015,Aravinda de Silva,Sri Lanka,Male,1965-10-17,All-rounder,Right-hand bat,Right-arm off-break,ODI,,,,,,,308,9284,34.90,11,64,145,106,39.40,,,,,World Cup winner 1996
+C016,MS Dhoni,India,Male,1981-07-07,Wicketkeeper Batter,Right-hand bat,Right-arm medium,T20I,2007,2016,,,,,98,1617,37.60,0,2,56,0,,57,34,,World Cup winner 2007
+C017,Rohit Sharma,India,Male,1987-04-30,Batter,Right-hand bat,Right-arm off-break,T20I,2017,2024,,,,,159,4231,32.05,5,32,121,1,113.00,,,,,World Cup winner 2024
+C018,Kane Williamson,New Zealand,Male,1990-08-08,Batter,Right-hand bat,Right-arm off-break,Test,,,,,,,105,9276,54.88,33,37,251,30,40.00,,,,,
+C019,Smriti Mandhana,India,Female,1996-07-18,Batter,Left-hand bat,Right-arm leg-break,ODI,,,,,,,100,4500,,,,,0,,,,,
+C020,Mithali Raj,India,Female,1982-12-03,Batter,Right-hand bat,Right-arm leg-break,ODI,,,,,,,232,7805,50.68,7,64,125,8,11.00,,,,,
+C021,Meg Lanning,Australia,Female,1992-03-25,Batter,Right-hand bat,Right-arm leg-break,ODI,,,,,,,103,4602,53.51,15,21,152,0,,,,,World Cup winner
+C022,Charlotte Edwards,England,Female,1979-12-17,Batter,Right-hand bat,Right-arm medium,ODI,,,,,,,191,5992,38.16,9,46,173,0,,,,,World Cup winner
+C023,Ellyse Perry,Australia,Female,1990-11-03,All-rounder,Right-hand bat,Right-arm fast,Test,,,,,,,13,928,58.00,2,4,213,39,19.70,,,,,
+C024,Heather Knight,England,Female,1991-12-26,All-rounder,Right-hand bat,Right-arm off-break,Test,,,,,,,14,1000,38.00,2,5,168,5,30.00,,,,,
