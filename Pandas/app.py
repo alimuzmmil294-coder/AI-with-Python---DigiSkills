@@ -7,7 +7,7 @@ myData = {
     "programme": ["AI", "Data Science", "Python"],
 }
 dataFrame = pd.DataFrame(myData)
-print(dataFrame)
+# print(dataFrame)
 cData = pd.read_csv("cricketData.csv")
 # print(cData)
 # print(cData.info())
@@ -15,3 +15,64 @@ cData = pd.read_csv("cricketData.csv")
 # print(cData.dtypes)
 # print(cData.head())
 # print(cData.describe())
+
+
+students = {
+    "name": [
+        "Muzammil Ali",
+        "Ali Raza",
+        "Ahmed Khan",
+        "Usman Malik",
+        "Hassan Ahmed",
+        "Bilal Hussain",
+        "Hamza Shah",
+        "Zain Abbas",
+        "Saad Ahmed",
+        "Abdullah Khan",
+    ],
+    "age": [20, 21, 22, 19, 23, 20, 21, 22, 19, 24],
+    "city": [
+        "Peshawar",
+        "Lahore",
+        "Karachi",
+        "Islamabad",
+        "Quetta",
+        "Peshawar",
+        "Multan",
+        "Lahore",
+        "Karachi",
+        "Islamabad",
+    ],
+    "programme": [
+        "Artificial Intelligence",
+        "Data Science",
+        "Python",
+        "Machine Learning",
+        "Web Development",
+        "Artificial Intelligence",
+        "Data Science",
+        "Python",
+        "Machine Learning",
+        "Web Development",
+    ],
+    "marks": [85, 92, 78, 88, 95, 81, 89, 76, 91, 84],
+    "grade": ["A", "A+", "B", "A", "A+", "B", "A", "B", "A+", "A"],
+    "is_passed": [True, True, True, True, True, False, True, True, True, True],
+}
+pdDict = pd.DataFrame(students)
+
+subset_iloc = pdDict.iloc[1:4, 0:4]
+highMarks = pdDict[pdDict["is_passed"] == False]
+# print("\n High marks achiver are: \n", highMarks)
+
+result = pdDict.loc[
+    ((pdDict["age"] > 20) & (pdDict["age"] < 25)) & (pdDict["marks"] < 90),
+    ["marks"],
+]
+
+change = pdDict.loc[pdDict["age"] < 30, "marks"] = 100
+print(change)
+# print(result)
+# print(pdDict)
+# print(pdDict.loc[0:9, ["name", "age"]])
+# print(subset_iloc)
