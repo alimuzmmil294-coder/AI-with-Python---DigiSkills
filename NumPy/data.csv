@@ -1,0 +1,21 @@
+Order_ID,Customer_Name,Product,Category,Quantity,Unit_Price,Total_Amount,City,Order_Date,Payment_Method
+1,Ali,Laptop,Electronics,2,75000,150000,Peshawar,2025-01-05,Cash
+2,Sara,Shirt,Clothing,3,1500,4500,Lahore,2025-01-08,Online
+3,Ahmed,Mobile,Electronics,1,45000,45000,Karachi,2025-01-12,Credit Card
+4,Fatima,Rice,Food,5,300,1500,Islamabad,2025-01-15,Cash
+5,Usman,Chair,Furniture,2,8500,17000,Quetta,2025-01-20,Debit Card
+6,Ayesha,Headphones,Electronics,4,2500,10000,Multan,2025-01-22,Online
+7,Hassan,Jeans,Clothing,2,3500,7000,Peshawar,2025-01-25,Cash
+8,Zain,Coffee,Food,3,800,2400,Lahore,2025-01-29,Credit Card
+9,Maryam,Table,Furniture,1,12000,12000,Karachi,2025-02-02,Online
+10,Bilal,Shoes,Clothing,2,5000,10000,Islamabad,2025-02-05,Debit Card
+11,Ali,Keyboard,Electronics,3,1800,5400,Multan,2025-02-08,Cash
+12,Sara,Milk,Food,6,250,1500,Quetta,2025-02-12,Online
+13,Ahmed,Sofa,Furniture,1,45000,45000,Peshawar,2025-02-15,Credit Card
+14,Fatima,Jacket,Clothing,2,6500,13000,Lahore,2025-02-19,Cash
+15,Usman,Laptop,Electronics,1,85000,85000,Karachi,2025-02-22,Debit Card
+16,Ayesha,Bread,Food,10,150,1500,Islamabad,2025-02-25,Online
+17,Hassan,Desk,Furniture,2,15000,30000,Multan,2025-03-01,Cash
+18,Zain,Mobile,Electronics,2,55000,110000,Quetta,2025-03-05,Credit Card
+19,Maryam,Shirt,Clothing,4,1800,7200,Peshawar,2025-03-09,Online
+20,Bilal,Rice,Food,8,350,2800,Lahore,2025-03-12,Debit Cards
