@@ -74,18 +74,23 @@ change = pdDict.loc[pdDict["age"] < 30, "marks"] = 100
 # print(change)
 # print(pdDict)
 
-salesData = pd.read_csv("sales_dataset_10000.csv")
-pd.set_option("display.max_rows", None)
-filteredData = salesData[
-    (salesData["Total_Sales"] > 0) & (salesData["Total_Sales"] < 1000)
-]
-
-subset = filteredData[["Total_Sales"]]
-
-
-# print(len(filteredData))
-
 # print(result)
 # print(pdDict)
 # print(pdDict.loc[0:9, ["name", "age"]])
 # print(subset_iloc)
+
+salesData = pd.read_csv("sales_dataset_10000.csv")
+# pd.set_option("display.max_rows", None)
+filteredData = salesData[
+    (salesData["Total_Sales"] > 0) & (salesData["Total_Sales"] < 1000)
+]
+
+subset = filteredData[["First_Name", "Last_Name", "Age", "Total_Sales"]]
+
+subset.to_excel("subsetExcel.xlsx", sheet_name="subsetExcel")
+subset.to_json("subsetJson.json", orient="records", date_format="iso")
+# print(salesData)
+print(subset)
+
+
+# print(len(filteredData))
