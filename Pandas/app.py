@@ -71,7 +71,20 @@ result = pdDict.loc[
 ]
 
 change = pdDict.loc[pdDict["age"] < 30, "marks"] = 100
-print(change)
+# print(change)
+# print(pdDict)
+
+salesData = pd.read_csv("sales_dataset_10000.csv")
+pd.set_option("display.max_rows", None)
+filteredData = salesData[
+    (salesData["Total_Sales"] > 0) & (salesData["Total_Sales"] < 1000)
+]
+
+subset = filteredData[["Total_Sales"]]
+
+
+# print(len(filteredData))
+
 # print(result)
 # print(pdDict)
 # print(pdDict.loc[0:9, ["name", "age"]])
