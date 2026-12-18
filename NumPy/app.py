@@ -1,33 +1,8 @@
-import numpy as np
+"""Compare a Python loop with NumPy's vectorized addition."""
+
 import time
 
-# # arr = np.array([[2, 4, 6, 8, 10], [1, 3, 5, 7, 9]])
-# # print(arr.shape)
-# # print(arr.ndim)
-# # print(arr.dtype)
-
-# # array = [1, 2, 3, 4, 5]
-# # startTime = time.time()
-# # arraySum = []
-# # # arraySum = array + 1
-# # for i in array:
-# #     arraySum.append(i + 1)
-# # endTime = time.time()
-# # finalTime = endTime - startTime
-# # print(f"Execution time: {finalTime} seconds")
-
-# # array2 = np.array([1, 2, 3, 4, 5])
-# # startTime = time.time()
-# # array2sum = array2 + 1
-# # endTime = time.time()
-# # finalTime = endTime - startTime
-# # print(f"Execution time for array2: {finalTime} seconds")
-
-# # print("This is for GitHub!")
-
-
-# import time
-# import numpy as np
+import numpy as np
 
 # arr = np.array([[2, 4, 6, 8, 10], [1, 3, 5, 7, 9]])
 # print(arr.shape)
@@ -49,18 +24,14 @@ import time
 # print("This is for GitHub!")
 
 
-# Operation time on List
 test_list = list(range(1_000_000))
 list_result = []
-startTime = time.time()
+start_time = time.perf_counter()
 for num in test_list:
     list_result.append(num + 1)
-endTime = time.time()
-print(f"The operation on List took: {endTime - startTime}")
+print(f"The operation on a Python list took: {time.perf_counter() - start_time:.6f}s")
 
-# Operation time on NumPy List
-test_Nplist = np.arange(1_000_000)
-startTime = time.time()
-np_result = test_Nplist + 1
-endTime = time.time()
-print(f"The operation on NumPy List took: {endTime - startTime}")
+test_np_array = np.arange(1_000_000)
+start_time = time.perf_counter()
+np_result = test_np_array + 1  # NumPy applies the operation to every element.
+print(f"The operation on a NumPy array took: {time.perf_counter() - start_time:.6f}s")

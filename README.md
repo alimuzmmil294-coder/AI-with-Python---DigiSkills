@@ -1,15 +1,15 @@
 # AI with Python
 
 A small, beginner-friendly Python learning workspace. It contains standalone
-scripts and Jupyter notebooks that introduce Python syntax, core data types,
-and the first object-oriented programming concepts.
+scripts, Jupyter notebooks, and small data files covering Python fundamentals,
+object-oriented programming, exceptions, files, NumPy, and Pandas.
 
 ## Learning path
 
 1. Run `FirstCode/app.py` to verify Python is installed.
-2. Run `ExampleCode/app.py` and open `ExampleCode/Pythonintro.ipynb`.
-3. Work through `FirstCode/code.ipynb` for core language fundamentals.
-4. Explore `OOPInPython/code.ipynb` for classes and constructors.
+2. Run the examples in `ExampleCode/` and `FirstCode/`.
+3. Work through the notebooks for language fundamentals and OOP.
+4. Explore `exceptionHandling/` and `fileSystem/` before NumPy/Pandas.
 
 ## Project layout
 
@@ -18,7 +18,11 @@ AI with Python/
 |-- README.md
 |-- FirstCode/       # First script and Python fundamentals notebook
 |-- ExampleCode/     # Basic scripts, notebook, and optional dependencies
-`-- OOPInPython/     # Classes and object-oriented practice
+|-- OOPInPython/     # Classes and object-oriented practice
+|-- exceptionHandling/ # Exception-handling practice
+|-- fileSystem/      # Text, CSV, JSON, and configuration-file practice
+|-- NumPy/           # List-versus-array operation comparison
+`-- Pandas/          # DataFrame filtering and export examples
 ```
 
 The scripts are intentionally small. The notebooks contain the teaching
@@ -48,6 +52,16 @@ The only requirement for the scripts is Python. From the project root, run:
 python FirstCode\app.py
 python ExampleCode\app.py
 python OOPInPython\app.py
+python exceptionHandling\app.py
+python fileSystem\app.py
+```
+
+`NumPy/app.py` requires NumPy. `Pandas/app.py` requires Pandas and an Excel
+writer such as OpenPyXL. Run those scripts from the project root:
+
+```powershell
+python NumPy\app.py
+python Pandas\app.py
 ```
 
 To use the notebooks, open them in Jupyter Notebook, JupyterLab, or an editor

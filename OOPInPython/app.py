@@ -1,24 +1,29 @@
-# A small polymorphism example: each class provides the same method name,
-# but each object supplies its own implementation.
+"""Demonstrate polymorphism with a shared method name."""
 print("Hello, World!")
 
 
 class Animal:
+    """Base example showing a general animal sound."""
+
     def sound(self):
         print("Animal Makes some sound!")
 
 
 class Cat:
+    """Provide the cat-specific implementation of ``sound``."""
+
     def sound(self):
         print("Cats sound is : Meow, Meow!")
 
 
 class Dog:
+    """Provide the dog-specific implementation of ``sound``."""
+
     def sound(self):
         print("Dog's sound is : Woof, woof!")
 
 
-# The loop calls `sound()` on different object types through one interface.
+# Python only needs each object to provide the method being called (duck typing).
 for pet in [Dog(), Cat()]:
     pet.sound()
 
