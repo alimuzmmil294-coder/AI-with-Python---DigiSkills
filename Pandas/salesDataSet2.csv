@@ -1,0 +1,297 @@
+Order_ID,Customer_ID,First_Name,Last_Name,Age,Gender,City,Country,Category,Product,Quantity,Unit_Price,Discount,Payment,Order_Date,Total_Sales
+ORD000001,CUST00915,Sara,Wilson,24,Male,Toronto,Pakistan,Electronics,Laptop,1,1113.62,5,Cash,2025-03-23,1057.94
+ORD000002,CUST00815,Emma,Wilson,62,Female,Islamabad,UAE,Clothing,Shoes,9,905.02,20,Cash,2024-11-22,6516.14
+ORD000003,CUST01379,Ahmed,Khan,42,Male,London,UK,Food,Juice,6,420.42,5,Cash,2026-07-29,2396.39
+ORD000004,CUST00323,Maryam,Shah,58,Female,Islamabad,Pakistan,Sports,Football,2,1459.81,15,Card,2025-08-15,2481.68
+ORD000005,CUST01139,Zain,Wilson,41,Male,London,UK,Electronics,Phone,4,1300.39,15,Bank Transfer,2024-05-26,4421.33
+ORD000006,CUST00670,Zain,Smith,35,Male,London,Pakistan,Sports,Bat,3,803.54,5,Cash,2025-10-08,2290.09
+ORD000007,CUST02941,Ayesha,Malik,59,Female,Toronto,UAE,Food,Rice,5,103.95,20,Bank Transfer,2024-10-12,415.8
+ORD000008,CUST01755,Omar,Smith,41,Male,Karachi,Canada,Clothing,Jacket,9,810.77,20,Cash,2024-04-06,5837.54
+ORD000009,CUST02443,Ahmed,Smith,42,Female,Dubai,Canada,Electronics,Laptop,3,943.03,15,Cash,2025-06-30,2404.73
+ORD000010,CUST01859,Ali,Wilson,64,Female,Karachi,Canada,Furniture,Chair,2,443.78,5,Bank Transfer,2026-11-05,843.18
+ORD000011,CUST02210,Maryam,Khan,56,Female,New York,Pakistan,Sports,Football,4,233.49,5,Bank Transfer,2025-09-21,887.26
+ORD000012,CUST00323,Ahmed,Wilson,49,Male,Karachi,USA,Clothing,Jacket,1,365.1,20,Card,2025-06-26,292.08
+ORD000013,CUST02209,Emma,Wilson,30,Female,Toronto,UK,Sports,Gloves,10,637.59,5,Wallet,2024-09-04,6057.11
+ORD000014,CUST02410,Maryam,Malik,55,Male,Peshawar,Pakistan,Clothing,Shirt,4,100.72,0,Card,2024-05-18,402.88
+ORD000015,CUST01141,John,Smith,31,Male,New York,USA,Electronics,Headphones,6,110.93,5,Wallet,2025-01-24,632.3
+ORD000016,CUST01735,Hassan,Smith,64,Male,Lahore,Pakistan,Electronics,Headphones,2,990.18,10,Bank Transfer,2024-08-11,1782.32
+ORD000017,CUST00575,Hassan,Malik,35,Female,Islamabad,Pakistan,Clothing,Jacket,4,289.36,15,Cash,2024-04-13,983.82
+ORD000018,CUST00682,Hassan,Smith,48,Male,Toronto,Pakistan,Sports,Bat,1,1453.65,5,Wallet,2024-01-05,1380.97
+ORD000019,CUST01169,Hassan,Wilson,64,Female,Karachi,USA,Food,Juice,5,1390.14,15,Card,2024-04-29,5908.1
+ORD000020,CUST00235,Ali,Brown,48,Male,Peshawar,Canada,Sports,Football,9,96.13,10,Card,2024-05-20,778.65
+ORD000021,CUST01654,Ahmed,Brown,33,Male,Lahore,UAE,Sports,Racket,2,1014.44,5,Bank Transfer,2025-02-22,1927.44
+ORD000022,CUST02752,John,Shah,47,Female,Lahore,Pakistan,Furniture,Table,4,402.09,5,Cash,2024-05-30,1527.94
+ORD000023,CUST01430,Ahmed,Malik,41,Female,Karachi,UAE,Sports,Racket,4,761.3,5,Cash,2025-09-05,2892.94
+ORD000024,CUST02267,Sara,Shah,36,Male,London,USA,Electronics,Monitor,3,400.38,0,Wallet,2025-05-29,1201.14
+ORD000025,CUST00181,Ali,Shah,67,Male,Dubai,USA,Electronics,Headphones,2,953.26,10,Wallet,2024-01-20,1715.87
+ORD000026,CUST02235,Ali,Shah,55,Male,Toronto,USA,Electronics,Laptop,2,1417.85,5,Bank Transfer,2026-01-16,2693.91
+ORD000027,CUST02732,Ahmed,Shah,67,Female,Karachi,USA,Electronics,Phone,6,319.06,5,Card,2026-04-24,1818.64
+ORD000028,CUST01687,John,Wilson,69,Male,Dubai,USA,Electronics,Laptop,3,1106.16,10,Wallet,2024-03-20,2986.63
+ORD000029,CUST01433,Usman,Malik,32,Male,Islamabad,UAE,Food,Juice,4,303.36,15,Bank Transfer,2024-05-22,1031.42
+ORD000030,CUST02784,Maryam,Shah,19,Male,Dubai,USA,Furniture,Sofa,6,964.02,15,Cash,2024-08-10,4916.5
+ORD000031,CUST01788,Omar,Brown,25,Female,Islamabad,UK,Sports,Football,7,521.8,10,Wallet,2024-01-04,3287.34
+ORD000032,CUST01492,Hassan,Khan,60,Female,London,Pakistan,Sports,Racket,9,1031.85,5,Bank Transfer,2026-04-16,8822.32
+ORD000033,CUST00522,Fatima,Smith,60,Female,Karachi,Canada,Furniture,Sofa,7,1047.33,20,Wallet,2024-01-01,5865.05
+ORD000034,CUST02485,John,Shah,47,Female,New York,USA,Furniture,Table,5,319.22,20,Card,2024-06-22,1276.88
+ORD000035,CUST01373,Ahmed,Malik,61,Female,Islamabad,USA,Furniture,Desk,9,997.46,20,Cash,2024-04-04,7181.71
+ORD000036,CUST01866,Hassan,Wilson,54,Male,Toronto,UAE,Clothing,Jacket,8,918.85,0,Card,2024-10-29,7350.8
+ORD000037,CUST00721,Emma,Brown,47,Male,Islamabad,Pakistan,Electronics,Headphones,2,1168.74,5,Card,2026-08-09,2220.61
+ORD000038,CUST02510,Emma,Brown,45,Female,Karachi,UAE,Sports,Gloves,9,895.2,15,Bank Transfer,2025-05-21,6848.28
+ORD000039,CUST01125,Zain,Khan,63,Female,Islamabad,UK,Furniture,Sofa,9,729.47,5,Bank Transfer,2024-06-14,6236.97
+ORD000040,CUST02894,Fatima,Khan,44,Female,London,Canada,Clothing,Jacket,3,350.74,5,Wallet,2024-05-07,999.61
+ORD000041,CUST02849,Ali,Brown,42,Female,Peshawar,UK,Clothing,Shoes,7,587.27,20,Wallet,2026-05-08,3288.71
+ORD000042,CUST02000,Fatima,Shah,45,Female,Peshawar,UAE,Sports,Racket,9,1200.8,5,Wallet,2024-12-04,10266.84
+ORD000043,CUST00111,Hassan,Brown,54,Male,Lahore,UAE,Food,Rice,3,1471.18,20,Wallet,2025-01-07,3530.83
+ORD000044,CUST01863,Ayesha,Shah,66,Female,Dubai,UAE,Electronics,Monitor,5,571.76,5,Cash,2026-08-21,2715.86
+ORD000045,CUST00919,John,Khan,67,Male,Peshawar,USA,Electronics,Phone,9,82.87,10,Cash,2024-11-08,671.25
+ORD000046,CUST02311,Fatima,Smith,62,Female,London,USA,Clothing,Shirt,3,712.97,0,Card,2025-09-29,2138.91
+ORD000047,CUST02359,John,Smith,43,Male,Lahore,Canada,Electronics,Phone,10,43.39,10,Cash,2025-09-09,390.51
+ORD000048,CUST00169,Ayesha,Brown,45,Female,Lahore,Canada,Sports,Racket,2,1195.36,20,Cash,2026-05-10,1912.58
+ORD000049,CUST02604,Zain,Wilson,27,Female,Karachi,Canada,Food,Juice,2,653.12,10,Wallet,2026-08-10,1175.62
+ORD000050,CUST00355,Usman,Smith,33,Female,Toronto,UK,Food,Coffee,10,406.25,5,Wallet,2025-10-27,3859.38
+ORD000051,CUST01395,Usman,Brown,62,Female,Peshawar,Canada,Clothing,Jeans,8,322.12,10,Cash,2025-05-09,2319.26
+ORD000052,CUST02829,Zain,Wilson,63,Female,New York,Pakistan,Food,Coffee,8,834.99,5,Bank Transfer,2025-03-29,6345.92
+ORD000053,CUST01512,Zain,Brown,51,Female,Toronto,Canada,Food,Juice,4,462.78,20,Bank Transfer,2026-07-18,1480.9
+ORD000054,CUST02955,Fatima,Shah,25,Male,Islamabad,USA,Furniture,Table,5,380.85,0,Bank Transfer,2026-12-10,1904.25
+ORD000055,CUST01214,Fatima,Shah,29,Female,Peshawar,Canada,Sports,Bat,5,1470.86,5,Bank Transfer,2024-04-03,6986.58
+ORD000056,CUST02613,Zain,Khan,18,Female,New York,UAE,Electronics,Headphones,9,441.74,5,Bank Transfer,2025-01-12,3776.88
+ORD000057,CUST00468,Ahmed,Smith,49,Male,Peshawar,USA,Electronics,Phone,5,1411.89,15,Bank Transfer,2024-06-23,6000.53
+ORD000058,CUST02484,Omar,Brown,32,Female,New York,UAE,Clothing,Shoes,2,839.32,15,Wallet,2025-09-17,1426.84
+ORD000059,CUST00852,John,Malik,34,Male,Karachi,USA,Sports,Bat,10,95.04,0,Cash,2024-11-16,950.4
+ORD000060,CUST01925,Usman,Khan,32,Female,Dubai,UAE,Electronics,Laptop,7,678.5,20,Card,2025-06-25,3799.6
+ORD000061,CUST00921,John,Malik,35,Male,Lahore,Pakistan,Sports,Bat,4,640.58,20,Bank Transfer,2025-08-14,2049.86
+ORD000062,CUST02867,Hassan,Shah,50,Female,New York,Pakistan,Food,Coffee,2,705.7,10,Wallet,2025-10-22,1270.26
+ORD000063,CUST02762,Omar,Brown,19,Female,Peshawar,USA,Sports,Gloves,5,43.67,5,Wallet,2025-07-23,207.43
+ORD000064,CUST00374,Zain,Shah,44,Female,London,Pakistan,Clothing,Jeans,10,656.65,15,Bank Transfer,2026-04-23,5581.52
+ORD000065,CUST02254,Ali,Smith,23,Female,Dubai,UK,Food,Coffee,5,995.56,15,Wallet,2026-11-19,4231.13
+ORD000066,CUST00769,Maryam,Shah,57,Female,New York,Pakistan,Electronics,Phone,9,695.65,0,Bank Transfer,2024-09-25,6260.85
+ORD000067,CUST00498,Ali,Wilson,56,Male,Karachi,UK,Furniture,Chair,8,1321.87,15,Wallet,2024-07-09,8988.72
+ORD000068,CUST02654,Sara,Smith,63,Female,Dubai,UAE,Clothing,Jacket,2,694.86,0,Wallet,2025-05-14,1389.72
+ORD000069,CUST02456,Maryam,Wilson,26,Male,Dubai,UAE,Food,Juice,9,221.24,5,Bank Transfer,2024-01-06,1891.6
+ORD000070,CUST02704,Zain,Malik,46,Female,London,UK,Furniture,Table,5,1257.03,20,Wallet,2025-10-21,5028.12
+ORD000071,CUST01683,Ali,Shah,65,Female,Toronto,UAE,Clothing,Jeans,4,859.84,5,Wallet,2024-03-16,3267.39
+ORD000072,CUST00412,Zain,Khan,51,Female,Peshawar,USA,Clothing,Jacket,9,1448.2,10,Card,2024-06-02,11730.42
+ORD000073,CUST02662,Ahmed,Shah,61,Female,London,UAE,Food,Coffee,5,511.15,15,Cash,2025-04-25,2172.39
+ORD000074,CUST00404,John,Wilson,24,Female,Karachi,UK,Furniture,Chair,4,1121.42,15,Cash,2025-10-26,3812.83
+ORD000075,CUST00597,Fatima,Brown,44,Male,Karachi,USA,Electronics,Laptop,5,540.9,15,Wallet,2025-05-08,2298.82
+ORD000076,CUST02613,Usman,Smith,34,Male,New York,UK,Food,Rice,10,218.96,15,Cash,2026-06-23,1861.16
+ORD000077,CUST02828,Usman,Smith,37,Male,Toronto,UAE,Furniture,Chair,10,452.24,15,Card,2026-02-20,3844.04
+ORD000078,CUST00090,John,Smith,35,Male,Peshawar,Canada,Sports,Gloves,6,864.34,10,Bank Transfer,2025-04-16,4667.44
+ORD000079,CUST02544,Usman,Wilson,66,Male,Lahore,Pakistan,Sports,Racket,6,332.41,5,Wallet,2024-03-09,1894.74
+ORD000080,CUST01209,Ayesha,Wilson,44,Male,Islamabad,USA,Sports,Racket,6,1099.88,0,Bank Transfer,2024-12-02,6599.28
+ORD000081,CUST01388,Ahmed,Smith,22,Male,Islamabad,UAE,Furniture,Sofa,8,1451.24,10,Cash,2026-03-19,10448.93
+ORD000082,CUST01510,John,Wilson,61,Female,Toronto,UK,Electronics,Laptop,5,807.18,15,Card,2026-08-23,3430.51
+ORD000083,CUST01344,Omar,Malik,59,Male,New York,UK,Electronics,Headphones,10,1326.93,20,Cash,2024-10-13,10615.44
+ORD000084,CUST00476,Ahmed,Malik,52,Male,Toronto,UAE,Electronics,Monitor,1,460.03,15,Wallet,2024-11-12,391.03
+ORD000085,CUST01672,Usman,Khan,62,Female,Islamabad,UAE,Food,Chocolate,2,1251.37,20,Card,2026-01-12,2002.19
+ORD000086,CUST00249,Hassan,Shah,30,Male,New York,Pakistan,Electronics,Phone,6,818.98,10,Cash,2024-04-13,4422.49
+ORD000087,CUST00841,Ahmed,Brown,31,Male,Islamabad,UK,Furniture,Desk,4,1483.29,20,Cash,2025-07-21,4746.53
+ORD000088,CUST00451,John,Khan,26,Male,London,USA,Clothing,Shoes,3,812.62,5,Cash,2024-12-22,2315.97
+ORD000089,CUST02155,Ahmed,Wilson,22,Female,New York,UK,Furniture,Chair,1,194.5,15,Wallet,2026-10-28,165.32
+ORD000090,CUST01236,Zain,Wilson,19,Male,New York,UAE,Clothing,Jacket,10,69.83,20,Cash,2026-10-01,558.64
+ORD000091,CUST02492,Sara,Khan,26,Female,London,UAE,Food,Juice,2,1349.4,10,Wallet,2026-11-01,2428.92
+ORD000092,CUST02682,John,Brown,64,Male,Toronto,UAE,Sports,Bat,7,153.27,0,Wallet,2025-11-25,1072.89
+ORD000093,CUST01281,Hassan,Shah,60,Female,London,USA,Food,Chocolate,7,626.9,0,Cash,2024-07-05,4388.3
+ORD000094,CUST00533,Maryam,Khan,55,Female,Lahore,UAE,Electronics,Monitor,2,650.66,10,Wallet,2024-04-15,1171.19
+ORD000095,CUST02368,Maryam,Malik,27,Female,Islamabad,Pakistan,Furniture,Sofa,10,472.11,0,Bank Transfer,2024-08-23,4721.1
+ORD000096,CUST02298,Omar,Brown,61,Male,Dubai,Pakistan,Furniture,Desk,10,343.11,15,Bank Transfer,2025-09-24,2916.44
+ORD000097,CUST02320,John,Smith,22,Male,Peshawar,Pakistan,Furniture,Desk,6,14.13,5,Wallet,2026-05-09,80.54
+ORD000098,CUST02956,Ayesha,Brown,56,Male,Peshawar,USA,Food,Rice,6,240.33,10,Cash,2024-06-16,1297.78
+ORD000099,CUST02487,Zain,Smith,35,Male,Lahore,UK,Furniture,Table,8,994.6,15,Cash,2025-08-03,6763.28
+ORD000100,CUST00187,Fatima,Smith,56,Male,Peshawar,USA,Sports,Racket,8,792.77,10,Card,2024-10-08,5707.94
+ORD000101,CUST02038,Emma,Smith,29,Male,Toronto,Canada,Furniture,Desk,5,495.54,0,Bank Transfer,2024-05-27,2477.7
+ORD000102,CUST00319,Ayesha,Brown,45,Female,Toronto,UK,Food,Coffee,1,657.15,15,Wallet,2024-02-12,558.58
+ORD000103,CUST01885,Emma,Shah,23,Female,Lahore,USA,Furniture,Table,3,1202.98,20,Wallet,2026-12-09,2887.15
+ORD000104,CUST00908,Ayesha,Malik,22,Male,Islamabad,UK,Electronics,Monitor,7,1306.43,10,Card,2025-04-28,8230.51
+ORD000105,CUST02468,Sara,Wilson,22,Male,New York,UAE,Electronics,Headphones,3,387.67,5,Bank Transfer,2025-10-09,1104.86
+ORD000106,CUST02587,Usman,Shah,55,Male,London,Canada,Clothing,Shirt,8,107.09,15,Bank Transfer,2026-08-03,728.21
+ORD000107,CUST00315,John,Khan,57,Female,New York,Canada,Food,Coffee,1,90.05,10,Wallet,2025-01-20,81.05
+ORD000108,CUST00254,Zain,Khan,69,Female,Lahore,Canada,Furniture,Desk,10,716.07,5,Cash,2025-05-22,6802.66
+ORD000109,CUST00651,Ayesha,Shah,36,Female,Toronto,UK,Food,Coffee,8,788.48,20,Bank Transfer,2024-05-14,5046.27
+ORD000110,CUST01164,Usman,Wilson,60,Male,London,Pakistan,Furniture,Desk,2,839.16,15,Bank Transfer,2025-09-27,1426.57
+ORD000111,CUST01269,Maryam,Smith,59,Female,Karachi,Canada,Food,Coffee,3,894.59,0,Wallet,2026-11-07,2683.77
+ORD000112,CUST00878,Ayesha,Smith,30,Male,Karachi,USA,Furniture,Chair,1,547.08,5,Bank Transfer,2024-07-26,519.73
+ORD000113,CUST00155,John,Shah,67,Male,Toronto,USA,Sports,Bat,9,1253.5,20,Card,2024-12-05,9025.2
+ORD000114,CUST01820,Omar,Shah,66,Female,Islamabad,Canada,Food,Rice,1,619.23,5,Bank Transfer,2026-08-18,588.27
+ORD000115,CUST01805,Zain,Shah,67,Female,Toronto,USA,Clothing,Jeans,6,1019.07,20,Card,2025-05-27,4891.54
+ORD000116,CUST00421,Emma,Brown,25,Female,Lahore,USA,Electronics,Monitor,8,1311.8,20,Wallet,2026-11-17,8395.52
+ORD000117,CUST01848,Ayesha,Khan,44,Male,Toronto,Canada,Clothing,Shoes,7,142.11,5,Card,2026-03-01,945.03
+ORD000118,CUST00406,Emma,Wilson,39,Male,Karachi,Pakistan,Electronics,Monitor,6,340.69,10,Wallet,2024-10-11,1839.73
+ORD000119,CUST00078,Usman,Malik,27,Female,Lahore,UK,Food,Rice,8,924.95,0,Bank Transfer,2024-09-06,7399.6
+ORD000120,CUST01873,Ahmed,Khan,49,Male,Islamabad,USA,Electronics,Monitor,4,632.64,20,Wallet,2024-01-04,2024.45
+ORD000121,CUST00768,John,Wilson,23,Female,Lahore,Canada,Sports,Football,6,364.64,15,Wallet,2026-08-20,1859.66
+ORD000122,CUST00067,Ayesha,Khan,40,Male,Lahore,Canada,Electronics,Monitor,7,1471.65,10,Card,2024-03-31,9271.4
+ORD000123,CUST02805,Zain,Wilson,48,Male,Karachi,Pakistan,Furniture,Table,9,511.13,5,Cash,2025-08-23,4370.16
+ORD000124,CUST01293,Usman,Brown,43,Female,Dubai,Pakistan,Clothing,Jeans,1,1187.71,0,Bank Transfer,2026-01-01,1187.71
+ORD000125,CUST01790,Hassan,Wilson,46,Female,London,USA,Electronics,Headphones,6,413.46,10,Wallet,2026-01-22,2232.68
+ORD000126,CUST00324,Hassan,Brown,70,Male,Dubai,UK,Sports,Football,5,1202.72,15,Cash,2025-11-02,5111.56
+ORD000127,CUST00683,Emma,Smith,40,Female,Peshawar,UK,Furniture,Table,5,671.64,15,Bank Transfer,2024-04-27,2854.47
+ORD000128,CUST00128,Sara,Brown,61,Female,Peshawar,USA,Electronics,Laptop,7,548.15,5,Card,2026-01-20,3645.2
+ORD000129,CUST02479,Sara,Wilson,46,Female,London,UAE,Furniture,Chair,7,1424.45,0,Card,2026-12-20,9971.15
+ORD000130,CUST01023,Ahmed,Khan,65,Male,New York,Canada,Furniture,Table,7,475.01,10,Cash,2025-06-20,2992.56
+ORD000131,CUST01170,Emma,Smith,30,Male,Karachi,Pakistan,Furniture,Table,8,325.78,20,Card,2026-06-30,2084.99
+ORD000132,CUST02253,Maryam,Shah,37,Male,Karachi,UK,Electronics,Phone,6,1003.42,0,Cash,2025-02-15,6020.52
+ORD000133,CUST01479,Maryam,Brown,41,Female,Karachi,Canada,Clothing,Shirt,4,1186.61,0,Cash,2025-09-25,4746.44
+ORD000134,CUST02355,Ahmed,Malik,38,Male,New York,UAE,Food,Juice,8,790.92,15,Card,2025-01-07,5378.26
+ORD000135,CUST00509,Maryam,Malik,37,Male,Karachi,UK,Clothing,Jeans,7,756.78,0,Bank Transfer,2026-11-28,5297.46
+ORD000136,CUST01125,Sara,Wilson,37,Male,Karachi,Canada,Furniture,Desk,2,379.65,20,Card,2025-11-22,607.44
+ORD000137,CUST00333,Ali,Wilson,67,Female,Islamabad,Canada,Sports,Gloves,1,1238.73,0,Cash,2026-10-16,1238.73
+ORD000138,CUST01979,Fatima,Wilson,43,Female,New York,Pakistan,Sports,Football,5,964.65,10,Card,2026-06-19,4340.93
+ORD000139,CUST02485,Sara,Shah,63,Female,London,UAE,Food,Rice,8,699.34,10,Bank Transfer,2026-11-20,5035.25
+ORD000140,CUST00502,Usman,Smith,33,Male,Lahore,Pakistan,Sports,Racket,2,482.08,15,Wallet,2026-05-06,819.54
+ORD000141,CUST02954,Ayesha,Malik,66,Male,New York,Canada,Clothing,Jacket,3,1221.15,20,Wallet,2025-09-23,2930.76
+ORD000142,CUST02071,Zain,Malik,31,Female,Peshawar,Pakistan,Food,Juice,1,139.62,15,Wallet,2026-08-21,118.68
+ORD000143,CUST01766,Sara,Shah,64,Female,Toronto,UK,Furniture,Chair,9,17.23,0,Wallet,2024-04-14,155.07
+ORD000144,CUST01183,Ahmed,Smith,50,Female,Dubai,Canada,Sports,Football,9,296.01,20,Card,2024-07-17,2131.27
+ORD000145,CUST02285,Ayesha,Malik,30,Female,Peshawar,Pakistan,Food,Coffee,6,1193.37,10,Card,2025-11-13,6444.2
+ORD000146,CUST02112,Sara,Shah,57,Female,Karachi,UAE,Food,Juice,9,688.2,20,Bank Transfer,2026-11-04,4955.04
+ORD000147,CUST01228,Zain,Khan,41,Female,Lahore,UAE,Sports,Racket,9,737.32,20,Cash,2026-08-29,5308.7
+ORD000148,CUST02391,Zain,Malik,51,Female,Karachi,USA,Furniture,Chair,10,868.56,0,Cash,2025-01-25,8685.6
+ORD000149,CUST01692,Emma,Malik,44,Female,Peshawar,USA,Electronics,Phone,8,473.97,5,Bank Transfer,2026-09-06,3602.17
+ORD000150,CUST01883,Maryam,Shah,52,Female,Dubai,Canada,Sports,Gloves,7,474.06,5,Card,2025-05-19,3152.5
+ORD000151,CUST01184,Emma,Malik,62,Female,London,UAE,Furniture,Sofa,9,451.26,10,Bank Transfer,2025-08-12,3655.21
+ORD000152,CUST01617,Ayesha,Malik,36,Male,Dubai,Pakistan,Electronics,Monitor,10,1016.55,15,Wallet,2025-06-09,8640.67
+ORD000153,CUST01111,Maryam,Wilson,35,Male,Lahore,Canada,Food,Rice,4,307.09,20,Card,2024-04-13,982.69
+ORD000154,CUST00411,Hassan,Shah,63,Female,Lahore,USA,Sports,Football,4,958.73,0,Card,2026-04-13,3834.92
+ORD000155,CUST01316,Usman,Wilson,21,Male,Islamabad,Canada,Food,Coffee,8,977.56,10,Card,2026-05-05,7038.43
+ORD000156,CUST02030,Sara,Wilson,36,Male,Peshawar,UK,Clothing,Shirt,1,1495.77,15,Bank Transfer,2025-08-05,1271.4
+ORD000157,CUST02066,Zain,Shah,30,Male,London,USA,Food,Chocolate,9,788.86,5,Bank Transfer,2025-01-16,6744.75
+ORD000158,CUST02763,Fatima,Malik,57,Female,Toronto,Canada,Electronics,Monitor,6,1187.2,20,Cash,2026-03-31,5698.56
+ORD000159,CUST01326,Fatima,Khan,34,Female,Islamabad,UAE,Electronics,Monitor,3,1472.62,15,Bank Transfer,2025-09-10,3755.18
+ORD000160,CUST02838,Fatima,Khan,60,Male,New York,UK,Sports,Bat,10,22.1,10,Wallet,2026-10-26,198.9
+ORD000161,CUST01506,Omar,Malik,32,Male,New York,USA,Furniture,Table,2,959.87,10,Bank Transfer,2026-05-01,1727.77
+ORD000162,CUST01014,John,Brown,68,Male,New York,Canada,Sports,Racket,8,1137.24,5,Cash,2024-08-17,8643.02
+ORD000163,CUST02346,Maryam,Malik,28,Female,New York,Pakistan,Electronics,Phone,9,1354.82,5,Wallet,2024-07-05,11583.71
+ORD000164,CUST00541,Maryam,Smith,47,Male,New York,UK,Sports,Football,8,1213.99,15,Wallet,2025-06-05,8255.13
+ORD000165,CUST01736,Ayesha,Wilson,22,Male,Lahore,UAE,Electronics,Laptop,4,869.58,0,Bank Transfer,2026-04-17,3478.32
+ORD000166,CUST01534,Hassan,Smith,42,Female,Lahore,Canada,Clothing,Jeans,3,1149.91,15,Bank Transfer,2024-08-30,2932.27
+ORD000167,CUST02982,Fatima,Khan,66,Male,Dubai,UAE,Clothing,Jacket,9,592.62,5,Wallet,2025-04-15,5066.9
+ORD000168,CUST00773,Emma,Khan,20,Female,Peshawar,USA,Clothing,Jeans,8,522.51,10,Cash,2024-07-25,3762.07
+ORD000169,CUST01003,Emma,Khan,43,Female,Islamabad,Canada,Sports,Bat,1,672.43,0,Cash,2024-10-13,672.43
+ORD000170,CUST01307,Omar,Brown,67,Female,Islamabad,UK,Sports,Bat,5,355.07,20,Card,2026-04-26,1420.28
+ORD000171,CUST00718,John,Wilson,45,Female,Peshawar,UK,Furniture,Table,5,96.13,20,Bank Transfer,2026-05-02,384.52
+ORD000172,CUST02204,Zain,Malik,32,Female,Karachi,UAE,Food,Coffee,3,453.33,5,Wallet,2026-05-03,1291.99
+ORD000173,CUST01045,Fatima,Shah,59,Male,New York,UK,Sports,Football,9,205.47,5,Card,2024-04-15,1756.77
+ORD000174,CUST00162,Ahmed,Malik,69,Male,New York,USA,Furniture,Sofa,7,1012.14,20,Bank Transfer,2024-02-01,5667.98
+ORD000175,CUST01962,Fatima,Wilson,56,Male,Toronto,USA,Clothing,Shoes,4,1443.31,0,Bank Transfer,2026-02-18,5773.24
+ORD000176,CUST01072,Ayesha,Brown,49,Female,Lahore,UAE,Food,Juice,9,974.84,10,Card,2026-01-29,7896.2
+ORD000177,CUST00598,Ali,Shah,53,Female,Dubai,USA,Furniture,Desk,7,73.34,5,Bank Transfer,2025-04-16,487.71
+ORD000178,CUST02256,John,Wilson,39,Female,New York,UAE,Food,Chocolate,10,1250.88,15,Card,2025-12-22,10632.48
+ORD000179,CUST00754,Maryam,Wilson,21,Male,Lahore,Pakistan,Clothing,Shirt,3,1081.87,15,Wallet,2024-10-08,2758.77
+ORD000180,CUST00896,Maryam,Smith,41,Male,New York,UAE,Clothing,Shirt,2,1062.22,0,Cash,2026-12-25,2124.44
+ORD000181,CUST02959,Usman,Brown,36,Male,Toronto,USA,Sports,Football,7,22.72,20,Cash,2026-12-09,127.23
+ORD000182,CUST01034,Ayesha,Shah,68,Female,Lahore,UK,Clothing,Jacket,4,291.94,20,Wallet,2025-05-13,934.21
+ORD000183,CUST02678,John,Khan,23,Female,Toronto,UAE,Clothing,Jacket,5,1027.64,0,Cash,2024-01-20,5138.2
+ORD000184,CUST02642,Ayesha,Brown,24,Male,Islamabad,USA,Clothing,Jacket,2,752.29,15,Bank Transfer,2024-04-05,1278.89
+ORD000185,CUST02696,Ali,Malik,38,Male,Islamabad,Canada,Electronics,Phone,5,1349.47,20,Wallet,2024-06-06,5397.88
+ORD000186,CUST01594,John,Brown,39,Female,Karachi,Pakistan,Furniture,Sofa,3,848.12,20,Cash,2024-07-19,2035.49
+ORD000187,CUST02479,Omar,Brown,43,Female,Peshawar,UK,Food,Chocolate,4,1258.82,10,Wallet,2025-04-12,4531.75
+ORD000188,CUST00761,John,Brown,60,Female,Lahore,Canada,Furniture,Sofa,9,1412.01,15,Card,2024-05-30,10801.88
+ORD000189,CUST01596,Ayesha,Shah,24,Male,Peshawar,UK,Electronics,Headphones,5,235.56,5,Bank Transfer,2025-07-06,1118.91
+ORD000190,CUST01839,Maryam,Brown,50,Female,Lahore,Pakistan,Electronics,Laptop,3,135.51,15,Bank Transfer,2024-07-09,345.55
+ORD000191,CUST00051,Usman,Smith,42,Male,Islamabad,Canada,Sports,Bat,10,1177.74,15,Wallet,2024-12-13,10010.79
+ORD000192,CUST00598,Ahmed,Malik,45,Female,Toronto,UK,Clothing,Jacket,5,455.19,15,Cash,2026-01-09,1934.56
+ORD000193,CUST02433,Omar,Malik,47,Male,Karachi,UK,Furniture,Chair,4,1082.74,15,Wallet,2025-11-11,3681.32
+ORD000194,CUST01804,Ayesha,Smith,70,Male,Dubai,UK,Sports,Bat,7,1207.09,10,Wallet,2025-10-05,7604.67
+ORD000195,CUST02847,John,Smith,54,Male,London,UAE,Clothing,Shoes,7,1453.24,10,Wallet,2026-01-17,9155.41
+ORD000196,CUST00737,John,Brown,19,Female,Islamabad,UAE,Electronics,Monitor,10,303.7,20,Cash,2026-04-17,2429.6
+ORD000197,CUST01035,John,Malik,63,Female,Toronto,Pakistan,Food,Chocolate,3,951.84,5,Wallet,2026-03-31,2712.74
+ORD000198,CUST02227,Ali,Shah,62,Male,Lahore,USA,Sports,Racket,9,1385.63,15,Card,2024-03-31,10600.07
+ORD000199,CUST01764,Ahmed,Khan,24,Female,Islamabad,Canada,Sports,Bat,7,1450.38,10,Wallet,2026-02-05,9137.39
+ORD000200,CUST02829,Maryam,Malik,40,Male,New York,Pakistan,Food,Juice,8,1159.65,20,Wallet,2024-06-24,7421.76
+ORD000201,CUST01866,Fatima,Brown,48,Female,New York,Pakistan,Electronics,Headphones,3,525.75,10,Wallet,2025-10-15,1419.53
+ORD000202,CUST00093,Ayesha,Wilson,24,Male,Islamabad,Canada,Electronics,Phone,5,71.8,0,Card,2025-11-08,359.0
+ORD000203,CUST01660,John,Malik,29,Female,Toronto,Pakistan,Sports,Bat,7,1437.9,5,Wallet,2026-05-29,9562.03
+ORD000204,CUST01141,Emma,Khan,54,Male,Karachi,UK,Food,Juice,1,1058.58,5,Card,2026-07-26,1005.65
+ORD000205,CUST02162,John,Shah,56,Female,Toronto,Canada,Electronics,Laptop,5,1007.7,15,Bank Transfer,2025-12-21,4282.72
+ORD000206,CUST02517,Omar,Khan,61,Male,London,Pakistan,Food,Rice,10,262.93,10,Bank Transfer,2024-08-27,2366.37
+ORD000207,CUST01592,Hassan,Brown,26,Female,Toronto,USA,Clothing,Jacket,6,1041.69,20,Card,2024-12-07,5000.11
+ORD000208,CUST01848,Omar,Khan,40,Male,New York,USA,Food,Rice,5,214.74,10,Wallet,2026-11-01,966.33
+ORD000209,CUST02909,Zain,Smith,28,Male,Peshawar,USA,Food,Juice,7,1028.62,15,Cash,2025-07-16,6120.29
+ORD000210,CUST02317,Emma,Smith,53,Male,Lahore,UK,Clothing,Shoes,9,436.56,15,Cash,2026-06-22,3339.68
+ORD000211,CUST02678,Fatima,Shah,20,Female,Dubai,UK,Sports,Football,4,1484.71,0,Wallet,2024-08-28,5938.84
+ORD000212,CUST02823,Ayesha,Wilson,57,Female,Karachi,Canada,Clothing,Jeans,4,1217.0,20,Card,2025-02-27,3894.4
+ORD000213,CUST02445,Maryam,Malik,38,Female,Dubai,Canada,Electronics,Monitor,10,529.47,10,Cash,2024-10-04,4765.23
+ORD000214,CUST02874,Sara,Malik,27,Female,Islamabad,UAE,Food,Chocolate,1,1488.77,5,Card,2025-07-04,1414.33
+ORD000215,CUST01651,Maryam,Wilson,35,Female,New York,UAE,Food,Juice,7,680.73,0,Cash,2024-07-09,4765.11
+ORD000216,CUST01630,Fatima,Smith,70,Male,New York,UK,Food,Juice,6,1275.91,20,Bank Transfer,2025-11-22,6124.37
+ORD000217,CUST01408,John,Khan,20,Male,New York,Pakistan,Sports,Football,10,200.24,15,Card,2026-06-22,1702.04
+ORD000218,CUST00829,Emma,Malik,59,Female,Karachi,UK,Food,Coffee,1,1487.8,15,Bank Transfer,2025-05-27,1264.63
+ORD000219,CUST00213,Hassan,Wilson,37,Male,Toronto,Pakistan,Electronics,Laptop,6,998.44,5,Cash,2025-03-13,5691.11
+ORD000220,CUST02128,John,Smith,18,Male,London,Pakistan,Food,Chocolate,2,203.39,5,Card,2026-09-05,386.44
+ORD000221,CUST00423,Ayesha,Shah,37,Male,Toronto,USA,Electronics,Phone,4,577.69,0,Cash,2026-12-22,2310.76
+ORD000222,CUST01803,Ayesha,Wilson,31,Male,Toronto,Canada,Sports,Gloves,1,917.43,5,Card,2024-06-26,871.56
+ORD000223,CUST02991,Hassan,Shah,45,Female,Karachi,USA,Electronics,Monitor,3,1129.91,20,Cash,2025-05-23,2711.78
+ORD000224,CUST01168,Emma,Khan,60,Female,Islamabad,Canada,Sports,Bat,10,902.01,20,Wallet,2025-08-28,7216.08
+ORD000225,CUST00988,Zain,Wilson,56,Male,Peshawar,UK,Electronics,Monitor,4,744.86,0,Card,2026-03-03,2979.44
+ORD000226,CUST01930,Ahmed,Khan,55,Male,Peshawar,UK,Sports,Bat,7,551.29,5,Cash,2024-05-03,3666.08
+ORD000227,CUST01702,Hassan,Wilson,43,Male,Karachi,UK,Food,Coffee,9,433.3,20,Bank Transfer,2024-06-10,3119.76
+ORD000228,CUST02198,Ayesha,Smith,55,Male,Dubai,UAE,Sports,Bat,4,1461.6,5,Cash,2025-05-15,5554.08
+ORD000229,CUST02494,Ali,Shah,60,Male,Lahore,Pakistan,Electronics,Phone,7,178.4,20,Cash,2024-12-01,999.04
+ORD000230,CUST00684,Ayesha,Malik,65,Female,Lahore,Pakistan,Food,Juice,6,786.89,10,Wallet,2025-07-11,4249.21
+ORD000231,CUST02571,Ahmed,Smith,47,Female,Peshawar,UAE,Sports,Bat,2,398.11,20,Bank Transfer,2024-11-18,636.98
+ORD000232,CUST00936,Emma,Brown,18,Male,Peshawar,USA,Furniture,Chair,2,1341.93,0,Wallet,2026-01-15,2683.86
+ORD000233,CUST02265,Emma,Wilson,59,Female,Islamabad,UK,Food,Rice,3,272.55,0,Wallet,2025-10-17,817.65
+ORD000234,CUST02057,John,Khan,29,Male,Peshawar,UAE,Furniture,Chair,2,859.45,0,Wallet,2025-08-01,1718.9
+ORD000235,CUST00033,Ayesha,Malik,36,Female,Islamabad,UAE,Furniture,Sofa,6,134.15,15,Wallet,2025-02-04,684.17
+ORD000236,CUST00098,Fatima,Brown,40,Male,London,Pakistan,Sports,Gloves,4,230.1,15,Bank Transfer,2024-07-31,782.34
+ORD000237,CUST02016,Ali,Malik,63,Female,Lahore,Pakistan,Clothing,Jeans,9,1474.76,15,Wallet,2026-02-01,11281.91
+ORD000238,CUST00547,John,Smith,22,Male,Toronto,USA,Food,Rice,2,873.25,20,Bank Transfer,2025-06-18,1397.2
+ORD000239,CUST01303,Zain,Shah,32,Male,Islamabad,USA,Furniture,Chair,7,1052.58,10,Card,2024-08-04,6631.25
+ORD000240,CUST00495,Maryam,Shah,67,Male,New York,UK,Clothing,Jacket,8,701.75,15,Bank Transfer,2024-09-02,4771.9
+ORD000241,CUST02887,Emma,Brown,20,Male,London,USA,Electronics,Laptop,3,1212.36,10,Card,2025-12-29,3273.37
+ORD000242,CUST01066,Sara,Khan,43,Female,Islamabad,Pakistan,Food,Chocolate,9,78.18,10,Cash,2024-10-13,633.26
+ORD000243,CUST00536,Fatima,Smith,41,Male,Dubai,Pakistan,Electronics,Laptop,1,97.2,5,Cash,2025-02-08,92.34
+ORD000244,CUST00502,Ali,Smith,21,Male,Toronto,UAE,Food,Chocolate,3,142.51,10,Cash,2026-02-22,384.78
+ORD000245,CUST01127,Usman,Smith,27,Male,Islamabad,UK,Food,Chocolate,3,534.15,5,Wallet,2026-09-08,1522.33
+ORD000246,CUST01718,Fatima,Wilson,69,Male,Peshawar,UAE,Electronics,Monitor,2,423.27,5,Wallet,2026-09-19,804.21
+ORD000247,CUST01108,Sara,Khan,38,Male,Peshawar,UK,Furniture,Chair,10,756.08,15,Wallet,2026-12-20,6426.68
+ORD000248,CUST00411,Fatima,Wilson,33,Female,Peshawar,USA,Furniture,Table,10,1499.41,5,Bank Transfer,2024-12-21,14244.4
+ORD000249,CUST02424,Ali,Wilson,62,Female,Karachi,Canada,Clothing,Jeans,4,890.82,10,Wallet,2025-09-24,3206.95
+ORD000250,CUST00953,Omar,Malik,19,Female,Peshawar,UK,Clothing,Jeans,8,61.76,0,Card,2025-11-28,494.08
+ORD000251,CUST02403,Emma,Malik,67,Male,London,Pakistan,Clothing,Shoes,6,94.04,5,Wallet,2024-07-25,536.03
+ORD000252,CUST03000,Hassan,Wilson,49,Female,Karachi,Canada,Furniture,Sofa,5,487.29,5,Card,2024-12-25,2314.63
+ORD000253,CUST00522,Sara,Wilson,18,Female,Peshawar,USA,Food,Juice,5,1102.32,10,Card,2024-08-01,4960.44
+ORD000254,CUST00975,Ayesha,Shah,28,Male,London,UAE,Food,Coffee,3,500.1,0,Bank Transfer,2025-03-05,1500.3
+ORD000255,CUST02951,Ali,Khan,42,Female,Toronto,USA,Clothing,Jacket,2,528.97,0,Wallet,2026-02-14,1057.94
+ORD000256,CUST02368,John,Wilson,32,Male,New York,Pakistan,Furniture,Chair,9,566.14,15,Bank Transfer,2024-02-11,4330.97
+ORD000257,CUST01401,Sara,Smith,28,Male,Lahore,UK,Furniture,Table,5,1427.73,0,Cash,2026-06-02,7138.65
+ORD000258,CUST00220,Ahmed,Shah,31,Male,Toronto,Canada,Clothing,Shoes,10,1335.18,5,Bank Transfer,2025-09-01,12684.21
+ORD000259,CUST02252,Zain,Malik,21,Female,Peshawar,UAE,Clothing,Shirt,2,79.2,20,Bank Transfer,2026-09-10,126.72
+ORD000260,CUST02615,Usman,Khan,48,Male,Dubai,UAE,Clothing,Jacket,2,43.47,5,Wallet,2025-06-26,82.59
+ORD000261,CUST01563,Ayesha,Malik,46,Male,Dubai,UAE,Electronics,Headphones,9,584.35,10,Bank Transfer,2025-04-08,4733.24
+ORD000262,CUST00352,John,Shah,69,Female,Islamabad,Canada,Furniture,Chair,10,97.15,0,Wallet,2026-12-06,971.5
+ORD000263,CUST02346,Fatima,Smith,37,Male,Toronto,Pakistan,Food,Rice,9,1032.17,15,Cash,2026-07-08,7896.1
+ORD000264,CUST00517,Ali,Smith,23,Female,Islamabad,USA,Clothing,Shoes,3,1458.39,5,Bank Transfer,2024-05-17,4156.41
+ORD000265,CUST01336,Usman,Brown,47,Male,Toronto,Pakistan,Electronics,Headphones,7,836.76,20,Card,2024-10-30,4685.86
+ORD000266,CUST00433,Omar,Khan,68,Female,London,UAE,Sports,Racket,10,876.1,0,Wallet,2026-09-21,8761.0
+ORD000267,CUST01129,Hassan,Malik,57,Female,Peshawar,UAE,Sports,Racket,10,712.2,5,Card,2024-04-10,6765.9
+ORD000268,CUST01384,Usman,Shah,35,Female,Lahore,USA,Food,Rice,5,1346.06,0,Bank Transfer,2026-06-26,6730.3
+ORD000269,CUST02645,Ahmed,Malik,46,Male,Toronto,UAE,Furniture,Sofa,5,1094.56,20,Cash,2026-11-21,4378.24
+ORD000270,CUST01653,Sara,Brown,54,Male,Karachi,USA,Clothing,Jeans,2,470.13,20,Cash,2025-05-25,752.21
+ORD000271,CUST02887,Fatima,Shah,41,Female,Toronto,Pakistan,Electronics,Laptop,8,80.59,10,Card,2026-02-01,580.25
+ORD000272,CUST02404,Maryam,Shah,40,Male,Dubai,Pakistan,Food,Juice,10,671.92,15,Cash,2026-03-02,5711.32
+ORD000273,CUST00907,John,Malik,61,Male,Dubai,UAE,Electronics,Laptop,3,1281.46,5,Cash,2026-08-28,3652.16
+ORD000274,CUST00917,Usman,Brown,69,Female,Dubai,UAE,Clothing,Jacket,3,903.71,0,Bank Transfer,2026-07-29,2711.13
+ORD000275,CUST02555,Hassan,Brown,24,Male,London,Canada,Furniture,Sofa,4,702.71,20,Bank Transfer,2024-08-09,2248.67
+ORD000276,CUST02624,Ayesha,Shah,34,Female,Islamabad,USA,Food,Rice,2,507.74,10,Cash,2026-04-07,913.93
+ORD000277,CUST01211,Usman,Smith,43,Female,Peshawar,Canada,Furniture,Desk,3,1083.32,15,Bank Transfer,2025-03-31,2762.47
+ORD000278,CUST02078,Usman,Malik,60,Male,Dubai,Pakistan,Sports,Gloves,8,1360.26,10,Card,2025-06-13,9793.87
+ORD000279,CUST02681,Ahmed,Malik,40,Male,Dubai,UAE,Sports,Racket,3,1420.65,10,Bank Transfer,2025-06-17,3835.76
+ORD000280,CUST01928,Ali,Wilson,55,Male,New York,USA,Sports,Football,5,698.32,0,Wallet,2026-12-21,3491.6
+ORD000281,CUST00563,Fatima,Shah,44,Female,Karachi,UK,Furniture,Desk,7,85.82,5,Cash,2026-09-25,570.7
+ORD000282,CUST00020,Zain,Shah,31,Male,Karachi,UAE,Furniture,Chair,3,473.55,0,Card,2026-06-07,1420.65
+ORD000283,CUST01571,Ali,Khan,52,Male,London,Pakistan,Food,Juice,7,646.39,15,Card,2024-02-06,3846.02
+ORD000284,CUST01279,Sara,Khan,42,Female,Karachi,Pakistan,Electronics,Laptop,4,343.27,10,Bank Transfer,2025-08-18,1235.77
+ORD000285,CUST01777,John,Malik,39,Female,London,USA,Food,Rice,9,896.57,10,Wallet,2024-02-09,7262.22
+ORD000286,CUST00866,Emma,Khan,55,Male,Lahore,UK,Clothing,Shirt,4,1092.12,5,Wallet,2025-06-07,4150.06
+ORD000287,CUST02712,Ahmed,Wilson,19,Male,Lahore,UAE,Sports,Gloves,10,77.64,0,Wallet,2024-09-10,776.4
+ORD000288,CUST00842,Emma,Wilson,58,Male,Dubai,UAE,Sports,Football,5,714.22,5,Bank Transfer,2024-10-07,3392.55
+ORD000289,CUST00483,Usman,Khan,68,Male,New York,USA,Food,Rice,2,769.82,20,Bank Transfer,2026-12-07,1231.71
+ORD000290,CUST00657,Ali,Brown,49,Male,New York,UK,Clothing,Jeans,6,1056.64,10,Cash,2024-01-27,5705.86
+ORD000291,CUST00611,Ahmed,Brown,22,Male,Dubai,USA,Electronics,Headphones,2,1253.67,15,Bank Transfer,2025-06-24,2131.24
+ORD000292,CUST00162,Usman,Shah,69,Female,Toronto,Pakistan,Food,Coffee,1,154.21,5,Cash,2024-01-20,146.5
+ORD000293,CUST02547,Usman,Wilson,23,Female,London,USA,Clothing,Shirt,3,496.35,15,Wallet,2026-03-30,1265.69
+ORD000294,CUST01728,John,Malik,25,Male,Peshawar,USA,Food,Coffee,5,1254.38,15,Wallet,2026-09-15,5331.12
+ORD000295,CUST01469,Omar,Khan,61,Male,New York,UAE,Sports,Football,8,275.98,15,Wallet,2026-06-21,1876.66
+ORD000296,CUST00051,Emma,Wilson,51,Male,London,Canada,Electronics,Laptop,2,396.11,10,
