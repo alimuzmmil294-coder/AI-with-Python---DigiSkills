@@ -20,9 +20,9 @@ AI with Python/
 |-- ExampleCode/     # Basic scripts, notebook, and optional dependencies
 |-- OOPInPython/     # Classes and object-oriented practice
 |-- exceptionHandling/ # Exception-handling practice
-|-- fileSystem/      # Text, CSV, JSON, and configuration-file practice
-|-- NumPy/           # List-versus-array operation comparison
-`-- Pandas/          # DataFrame filtering and export examples
+|-- fileSystem/       # Text, CSV, JSON, and configuration-file practice
+|-- NumPy/            # List-versus-array operation comparison
+`-- Pandas/           # DataFrame filtering and export examples
 ```
 
 The scripts are intentionally small. The notebooks contain the teaching
@@ -129,7 +129,7 @@ flowchart LR
 
 The `OOPInPython` notebook builds this idea step by step: define a class,
 construct an object, read its attributes, then add a method that operates on
-the object’s own data.
+the object's own data.
 
 ## Notes for contributors
 

@@ -1,5 +1,5 @@
 """FirstCode: the smallest runnable Python example in this workspace."""
 
-# `print` writes the supplied text to the terminal.  This file is intended
-# as a quick check that Python is installed and that the project can run.
+# `print` writes text to the terminal. This file is a quick check that Python
+# is installed and that the project runs successfully.
 print("Hello, Muzammil Ali!")

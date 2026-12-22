@@ -1,2 +1,2 @@
-// This is the .JS file!;
+// This JavaScript file is included as a simple file-system example.
 1

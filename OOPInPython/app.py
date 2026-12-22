@@ -23,12 +23,12 @@ class Dog:
         print("Dog's sound is : Woof, woof!")
 
 
-# Python only needs each object to provide the method being called (duck typing).
+# Duck typing: each object only needs to provide the method being called.
 for pet in [Dog(), Cat()]:
     pet.sound()
 
 
-# Uncomment these lines to compare individual objects and their behavior:
+# Uncomment these lines to call the method on individual objects:
 # cat = Cat()
 # animal = Animal()
 # animal.sound()

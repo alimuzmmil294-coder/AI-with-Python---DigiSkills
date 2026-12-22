@@ -9,8 +9,7 @@ myData = {
     "programme": ["AI", "Data Science", "Python"],
 }
 data_frame = pd.DataFrame(myData)
-# ``cricketData.csv`` demonstrates loading a file relative to the working
-# directory. Run this script from the project root, where the file is located.
+# Load a CSV using a path relative to the project root.
 cricket_data = pd.read_csv("Pandas/cricketData.csv")
 
 
@@ -78,5 +77,5 @@ subset = filtered_data[["First_Name", "Last_Name", "Age", "Total_Sales"]]
 
 subset.to_excel("Pandas/subsetExcel.xlsx", sheet_name="subsetExcel", index=False)
 subset.to_json("Pandas/subsetJson.json", orient="records", date_format="iso")
-# Exporting to Excel/JSON makes the transformed subset easy to inspect later.
+# Export the filtered subset so it can be inspected outside Python.
 print(subset)
